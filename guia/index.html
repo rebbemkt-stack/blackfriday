@@ -61,19 +61,19 @@ li{margin-bottom:6px}
     <div class="offer">
       <div class="big">Te descuento los 8,99 €</div>
       <p>que has pagado por la guía en tu primer pago del club. Usa este código al pagar:</p>
-      <div class="code" id="codigo">GUIA899</div>
+      <div class="code" id="codigo">MIGUIA</div>
       <button class="btn ghost" id="copiar" type="button">Copiar código</button>
     </div>
     <a class="btn club" href="https://buy.stripe.com/7sYcN8c6efXP18ParJ6EU0w" target="_blank" rel="noopener">Unirme al club · Trimestral</a>
     <a class="btn ghost" href="https://buy.stripe.com/8x28wS8U25jbbNtgQ76EU0n" target="_blank" rel="noopener">Prefiero el plan mensual</a>
-    <p class="small">Pega el código <b>GUIA899</b> en "Añadir código promocional" antes de pagar.</p>
+    <p class="small">Pega el código <b>MIGUIA</b> en "Añadir código promocional" antes de pagar.</p>
   </div>
 
   <p class="tip">¿Alguna duda? Escríbeme por Instagram a <b>@rebedsants</b> 🩷</p>
 </main>
 <script>
 document.getElementById("copiar").addEventListener("click",function(){
-  var b=this,t="GUIA899";
+  var b=this,t="MIGUIA";
   function ok(){b.textContent="¡Copiado! ✓";setTimeout(function(){b.textContent="Copiar código"},2000)}
   function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById("codigo"));var s=getSelection();s.removeAllRanges();s.addRange(r)}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,sel)}else{sel()}
